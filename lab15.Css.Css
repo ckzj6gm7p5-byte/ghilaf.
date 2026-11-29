@@ -1,0 +1,229 @@
+
+‏<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>غلاف | مكتبة الكتب</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background-color: #f8f5ef;
+            color: #40372f;
+        }
+
+        /* الهيدر */
+        header {
+            background-color: #e9dfd2;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        header h1 {
+            color: #72543e;
+            font-size: 32px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #554638;
+            margin: 0 12px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #a17b58;
+        }
+
+        /* المحتوى الرئيسي */
+        main {
+            padding: 65px 8%;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .text-content {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .text-content h2 {
+            font-size: 38px;
+            color: #72543e;
+            margin-bottom: 25px;
+        }
+
+        .text-content p {
+            font-size: 19px;
+            line-height: 2.2;
+            color: #65584b;
+        }
+
+        .text-content .welcome {
+            font-size: 16px;
+            color: #a17b58;
+            margin-bottom: 12px;
+        }
+
+        /* صورة الكتب */
+        .books {
+            flex: 1;
+            min-width: 280px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .book {
+            width: 125px;
+            height: 190px;
+            border-radius: 5px 12px 12px 5px;
+            box-shadow: 5px 8px 15px #c9bbaa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            transition: 0.3s;
+            padding: 12px;
+        }
+
+        .book:hover {
+            transform: translateY(-8px);
+        }
+
+        .book::before {
+            content: "";
+            position: absolute;
+            right: 8px;
+            top: 0;
+            height: 100%;
+            width: 3px;
+            background-color: rgba(255,255,255,0.3);
+        }
+
+        .book h3 {
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        .book span {
+            display: block;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        .history {
+            background: linear-gradient(145deg, #79583e, #493525);
+            color: #f2e4c7;
+        }
+
+        .dreams {
+            background: linear-gradient(145deg, #9d9aaf, #55536c);
+            color: #f4edf7;
+        }
+
+        .stories {
+            background: linear-gradient(145deg, #b58a72, #76513f);
+            color: #fff1df;
+        }
+
+        .wisdom {
+            background: linear-gradient(145deg, #9b9b7b, #565b45);
+            color: #f5f1dc;
+        }
+
+        /* زر */
+        .button {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 14px 30px;
+            background-color: #72543e;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #927458;
+        }
+
+        /* الفوتر */
+        footer {
+            background-color: #e9dfd2;
+            text-align: center;
+            padding: 30px 15px;
+            margin-top: 40px;
+            color: #554638;
+        }
+
+        footer p {
+            margin: 10px 0;
+            line-height: 1.8;
+        }
+
+        footer a {
+            color: #72543e;
+            text-decoration: none;
+        }
+
+        /* للجوال */
+        @media (max-width: 650px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav {
+                width: 100%;
+            }
+
+            nav a {
+                margin: 7px;
+                display: inline-block;
+            }
+
+            main {
+                padding: 40px 6%;
+            }
+
+            .hero {
+                text-align: center;
+            }
+
+            .text-content h2 {
+                font-size: 30px;
+            }
+
+            .text-content p {
+                font-size: 17px;
+            }
+
+            .book {
+              width: 105px;
+                height: 165px;
+            }
+
+            .book h3 {
+                font-size: 17px;
